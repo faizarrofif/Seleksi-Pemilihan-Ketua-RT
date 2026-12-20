@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1740" width="760" height="1740" font-family="DejaVu Sans, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="760" height="1740" fill="white"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#555555"/></marker></defs>
+<text x="24" y="34" text-anchor="start" font-size="15" font-weight="bold" fill="#111111">Flowchart Seleksi Pemilihan Ketua RT</text>
+<path d="M240 88V114" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 154V188" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 256V286" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 338V364" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 404V438" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 506V536" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 576V610" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 662V694" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 762V798" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 838V872" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 940V972" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1040V1080" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1120V1156" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1224V1256" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1324V1358" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1410V1452" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1520V1558" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M240 1610V1648" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 222H540" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 472H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M590 446V384H400" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 728H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M590 696V636H400" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 906H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M715 906H735V1100H400" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 1006H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M120 1190H56V636H80" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 1290H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 1486H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M360 1682H465" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M590 1656V1584H400" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M120 1682H24V222H120" fill="none" stroke="#555555" stroke-width="1.25" marker-end="url(#a)"/>
+<path d="M715 1006H735" fill="none" stroke="#555555" stroke-width="1.25"/>
+<path d="M590 1316V1431H240" fill="none" stroke="#555555" stroke-width="1.25"/>
+<path d="M590 1512V1539H240" fill="none" stroke="#555555" stroke-width="1.25"/>
+<rect x="160.0" y="52" width="160" height="36" rx="18" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="74" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111111">Mulai</text>
+<rect x="80" y="114.0" width="320" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="138" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">ulang ← y</text>
+<polygon points="240,188 360,222 240,256 120,222" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="226" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">ulang = y atau Y?</text>
+<rect x="540.0" y="204" width="140" height="36" rx="18" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="610" y="226" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111111">Selesai</text>
+<rect x="80" y="286.0" width="320" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="309" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Reset pemenang, maxSuara, maxKampanye,</text>
+<text x="240" y="325" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">totalSuara, dan seri</text>
+<rect x="80" y="364.0" width="320" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="388" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Input jumlahKandidat</text>
+<polygon points="240,438 360,472 240,506 120,472" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="476" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Jumlah kandidat 2 s.d. 10?</text>
+<rect x="465" y="446.0" width="250" height="52" rx="8" fill="none" stroke="#dc2626" stroke-width="1.25"/>
+<text x="590" y="469" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Error: jumlah kandidat</text>
+<text x="590" y="485" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">harus 2 sampai 10</text>
+<rect x="80" y="536.0" width="320" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="560" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">i ← 1</text>
+<rect x="80" y="610.0" width="320" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="633" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Input nama, suara, kampanye</text>
+<text x="240" y="649" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">(sisaSuara = 100 − totalSuara)</text>
+<polygon points="240,694 360,728 240,762 120,728" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="732" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Data valid?</text>
+<rect x="465" y="696.0" width="250" height="64" rx="8" fill="none" stroke="#dc2626" stroke-width="1.25"/>
+<text x="590" y="717" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Error: nama kosong,</text>
+<text x="590" y="733" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">suara di luar 0 s.d. sisaSuara,</text>
+<text x="590" y="749" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">atau kampanye negatif</text>
+<rect x="80" y="798.0" width="320" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="822" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">totalSuara ← totalSuara + suara</text>
+<polygon points="240,872 360,906 240,940 120,906" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="903" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Lebih baik dari</text>
+<text x="240" y="919" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">pemenang?</text>
+<rect x="465" y="880.0" width="250" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="590" y="903" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Update pemenang, maxSuara,</text>
+<text x="590" y="919" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">maxKampanye; seri ← false</text>
+<polygon points="240,972 360,1006 240,1040 120,1006" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1003" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Suara dan kampanye</text>
+<text x="240" y="1019" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">sama persis?</text>
+<rect x="465" y="986.0" width="250" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="590" y="1010" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">seri ← true</text>
+<rect x="80" y="1080.0" width="320" height="40" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1104" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">i ← i + 1</text>
+<polygon points="240,1156 360,1190 240,1224 120,1190" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1194" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">i ≤ jumlahKandidat?</text>
+<polygon points="240,1256 360,1290 240,1324 120,1290" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1294" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">seri = true?</text>
+<rect x="465" y="1264.0" width="250" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="590" y="1287" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Cetak: terjadi seri,</text>
+<text x="590" y="1303" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">disarankan pemilihan ulang</text>
+<rect x="80" y="1358.0" width="320" height="52" rx="8" fill="#e8f0fe" stroke="#2563eb" stroke-width="2"/>
+<text x="240" y="1381" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111111">Cetak pemenang, persentase suara,</text>
+<text x="240" y="1397" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#111111">dan jumlah kampanye</text>
+<polygon points="240,1452 360,1486 240,1520 120,1486" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1490" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">totalSuara kurang dari 100?</text>
+<rect x="465" y="1460.0" width="250" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="590" y="1483" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Cetak peringatan:</text>
+<text x="590" y="1499" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">ada suara tidak sah</text>
+<rect x="80" y="1558.0" width="320" height="52" rx="8" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1581" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Tanya pemilihan ulang (y/n)</text>
+<text x="240" y="1597" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Input ulang</text>
+<polygon points="240,1648 360,1682 240,1716 120,1682" fill="none" stroke="#555555" stroke-width="1.25"/>
+<text x="240" y="1686" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#111111">Jawaban y, Y, n, atau N?</text>
+<rect x="465" y="1656.0" width="250" height="52" rx="8" fill="none" stroke="#dc2626" stroke-width="1.25"/>
+<text x="590" y="1679" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">Error: jawaban</text>
+<text x="590" y="1695" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#111111">harus y atau n</text>
+<text x="248" y="276" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="450" y="214" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="248" y="526" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="412" y="464" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="248" y="784" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="412" y="720" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="412" y="898" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="248" y="962" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="412" y="998" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="248" y="1062" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="88" y="1182" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="248" y="1246" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="412" y="1282" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="248" y="1346" text-anchor="start" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="412" y="1478" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="232" y="1542" text-anchor="end" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<text x="72" y="1674" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">ya</text>
+<text x="412" y="1674" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#666666">tidak</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1Y2JjMjdiNi04NzdmLTRlYTEtYWJmNC0xOTU3NWIwYjQxYTgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCrfuSAhkTphgmFfzPNL1BMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo0ZjM5NzhjMC1iYWVlLTQyMDYtYTliYy0xMTdhZTE4ZmIyNzBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNodpBEUdZkj72/xYxkDiwPQgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg4gaYJix4QnXGrR2jVUt42S+Pt0z94TluQLIzrnuvgCWkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaP2OdxcHgh0yFxEQHymsMS8AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIL7pShc+O5jihCl95a9kzm5OWpND9YlhNvJ33lTiXSZWZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTUTZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjVjYmMyN2I2LTg3N2YtNGVhMS1hYmY0LTE5NTc1YjBiNDFhOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjgyZTA2YWEzLWIyZGEtNDI4NC1iNTcxLTIyNmJhYzczMzc2MHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDiBpgmLHhCdcatHaNVS3jZL4+3TP3hOW5AsjOue6+AJaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggeJcMj8H1mtlb1FZ9ZTVCSbDXA1mc406rc3A30xc9DvuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggvCUxai3njxnp/SIQ7f/CgMx2RnPSpFRAqOULblUQfDJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQLpWeaOUPVz+N6JPx7lwTvgJ3FVL5OsxQzOzZlGko846mCsvblreMUfwpfVjCNsT+p1gnVrY2IAbWdGnGwODgqE=</c2pa:manifest></metadata></svg>
