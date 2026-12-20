@@ -1,0 +1,214 @@
+package main
+
+import "fmt"
+
+func bacaToken() string {
+	var s, buang string
+	_, err := fmt.Scanln(&s)
+	if err != nil && err.Error() == "expected newline" {
+		for {
+			_, e := fmt.Scanln(&buang)
+			if e == nil || e.Error() == "unexpected newline" {
+				break
+			}
+		}
+	}
+	return s
+}
+
+func ubahKeInteger(teks string) (int, bool) {
+	if teks == "" {
+		return 0, false
+	}
+	negatif := false
+	mulai := 0
+	if teks[0] == '-' {
+		negatif = true
+		mulai = 1
+	}
+	if mulai == len(teks) {
+		return 0, false
+	}
+	hasil := 0
+	for i := mulai; i < len(teks); i++ {
+		if teks[i] < '0' || teks[i] > '9' {
+			return 0, false
+		}
+		hasil = hasil*10 + int(teks[i]-'0')
+		if hasil > 1000000000 {
+			return 0, false
+		}
+	}
+	if negatif {
+		hasil = -hasil
+	}
+	return hasil, true
+}
+
+func ubahKeReal(teks string) (float64, bool) {
+	if teks == "" {
+		return 0, false
+	}
+	negatif := false
+	mulai := 0
+	if teks[0] == '-' {
+		negatif = true
+		mulai = 1
+	}
+	if mulai == len(teks) {
+		return 0, false
+	}
+	hasil := 0.0
+	pembagi := 1.0
+	adaKoma := false
+	adaAngka := false
+	for i := mulai; i < len(teks); i++ {
+		c := teks[i]
+		if c == '.' || c == ',' {
+			if adaKoma {
+				return 0, false
+			}
+			adaKoma = true
+		} else if c >= '0' && c <= '9' {
+			adaAngka = true
+			if adaKoma {
+				pembagi = pembagi * 10
+				hasil = hasil + float64(c-'0')/pembagi
+			} else {
+				hasil = hasil*10 + float64(c-'0')
+			}
+		} else {
+			return 0, false
+		}
+	}
+	if !adaAngka {
+		return 0, false
+	}
+	if negatif {
+		hasil = -hasil
+	}
+	return hasil, true
+}
+
+func main() {
+	var nama, pemenang, ulang string
+	var suara, maxSuara, totalSuara, sisaSuara float64
+	var kampanye, maxKampanye, jumlahKandidat, i int
+	var seri, valid bool
+
+	ulang = "y"
+
+	for ulang == "y" || ulang == "Y" {
+		pemenang = ""
+		maxSuara = 0.0
+		maxKampanye = 0
+		totalSuara = 0.0
+		seri = false
+
+		fmt.Println()
+		fmt.Println("=== SELEKSI PEMILIHAN KETUA RT ===")
+
+		// Input jumlah kandidat (2 - 10)
+		valid = false
+		for !valid {
+			fmt.Print("Masukkan jumlah kandidat (2-10) : ")
+			angka, ok := ubahKeInteger(bacaToken())
+			if !ok {
+				fmt.Println("Error: input harus berupa bilangan bulat.")
+			} else if angka < 2 || angka > 10 {
+				fmt.Println("Error: jumlah kandidat harus 2 sampai 10.")
+			} else {
+				jumlahKandidat = angka
+				valid = true
+			}
+		}
+
+		for i = 1; i <= jumlahKandidat; i++ {
+			fmt.Println()
+
+			// Input nama (tidak boleh kosong)
+			valid = false
+			for !valid {
+				fmt.Print("Masukkan nama kandidat ", i, " (tanpa spasi) : ")
+				nama = bacaToken()
+				if nama == "" {
+					fmt.Println("Error: nama tidak boleh kosong.")
+				} else {
+					valid = true
+				}
+			}
+
+			// Input persentase suara (0 sampai sisa suara)
+			sisaSuara = 100.0 - totalSuara
+			valid = false
+			for !valid {
+				fmt.Print("Masukkan persentase suara kandidat ", i, " (%) [maks ", sisaSuara, "] : ")
+				angka, ok := ubahKeReal(bacaToken())
+				if !ok {
+					fmt.Println("Error: input harus berupa angka.")
+				} else if angka < 0.0 || angka > sisaSuara+0.0001 {
+					fmt.Print("Error: persentase suara harus 0 sampai ", sisaSuara, ".\n")
+				} else {
+					suara = angka
+					valid = true
+				}
+			}
+			totalSuara = totalSuara + suara
+
+			// Input jumlah kampanye (tidak boleh negatif)
+			valid = false
+			for !valid {
+				fmt.Print("Masukkan jumlah kampanye kandidat ", i, " (kali) : ")
+				angka, ok := ubahKeInteger(bacaToken())
+				if !ok {
+					fmt.Println("Error: input harus berupa bilangan bulat.")
+				} else if angka < 0 {
+					fmt.Println("Error: jumlah kampanye tidak boleh negatif.")
+				} else {
+					kampanye = angka
+					valid = true
+				}
+			}
+
+			// Bandingkan dengan pemenang sementara
+			if i == 1 || suara > maxSuara || (suara == maxSuara && kampanye > maxKampanye) {
+				pemenang = nama
+				maxSuara = suara
+				maxKampanye = kampanye
+				seri = false
+			} else if suara == maxSuara && kampanye == maxKampanye {
+				seri = true
+			}
+		}
+
+		fmt.Println()
+		fmt.Println("Hasil pemilihan ketua RT :")
+		if seri {
+			fmt.Println("Terjadi seri! Suara dan jumlah kampanye kandidat teratas sama.")
+			fmt.Println("Disarankan melakukan pemilihan ulang.")
+		} else {
+			fmt.Println("Ketua RT yang terpilih      :", pemenang+".")
+			fmt.Print("Banyak suara yang diperoleh : ", maxSuara, "%.\n")
+			fmt.Println("Jumlah Kampanye             :", maxKampanye, "kali.")
+		}
+
+		if totalSuara < 100.0-0.0001 {
+			fmt.Print("Peringatan: total suara ", totalSuara, "%, sisa ", 100.0-totalSuara, "% dianggap suara tidak sah.\n")
+		}
+
+		// Tanya pemilihan ulang (hanya y/n)
+		fmt.Println()
+		valid = false
+		for !valid {
+			fmt.Print("Apakah ingin melakukan pemilihan ulang? (y/n): ")
+			ulang = bacaToken()
+			if ulang == "y" || ulang == "Y" || ulang == "n" || ulang == "N" {
+				valid = true
+			} else {
+				fmt.Println("Error: jawaban harus y atau n.")
+			}
+		}
+	}
+
+	fmt.Println("Program selesai.")
+}
